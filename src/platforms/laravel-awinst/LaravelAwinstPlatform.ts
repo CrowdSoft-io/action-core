@@ -55,15 +55,15 @@ export class LaravelAwinstPlatform implements PlatformInterface {
         },
         {
           name: "Laravel - Run migrations",
-          actions: [`php7.4 ${context.remote.releaseDir}/core/artisan migrate --force --no-interaction`]
+          actions: [`php8.3 ${context.remote.releaseDir}/core/artisan migrate --force --no-interaction`]
         },
         {
           name: "Laravel - Run migration actions",
-          actions: [`php7.4 ${context.remote.releaseDir}/core/artisan migrate:actions --force --no-interaction`]
+          actions: [`php8.3 ${context.remote.releaseDir}/core/artisan migrate:actions --force --no-interaction`]
         },
         {
           name: "Laravel - Clear cache",
-          actions: [`php7.4 ${context.remote.releaseDir}/core/artisan cache:clear`]
+          actions: [`php8.3 ${context.remote.releaseDir}/core/artisan cache:clear`]
         }
       ]
     };
