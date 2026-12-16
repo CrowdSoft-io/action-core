@@ -31,10 +31,7 @@ export class LaravelAwinstPlatform implements PlatformInterface {
       "core/storage/api-docs"
     );
 
-    await this.runner.run("rm", "robots.txt");
-    await this.runner.run("cp", ".ci-cd/robots/robots.prod.txt", "robots.txt");
-
-    const files: Array<string> = ["assets", "core", "ai.txt", "index.php", "robots.txt"];
+    const files: Array<string> = ["assets", "core", "ai.txt", "index.php"];
 
     return {
       files,
